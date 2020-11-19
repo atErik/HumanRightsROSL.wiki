@@ -1,9 +1,14 @@
-Welcome to the HumanRightsROSL project's wiki pages !
+Welcome to the HumanRightsROSL project's wiki pages !  
 
-All information, items, wiki based pages, sub-pages, contents, etc of this project are licensed under <a href="HumanRightsROSL.txt">HumanRightsROSL</a>.  
-IF YOU DO NOT AGREE WITH THE LICENSE/CONTRACT, YOU CANNOT USE AN INFO OR ANY ITEM IN ANY FORM OR WAY, SO YOU CANNOT SCROLL-DOWN, VIEW, ETC, YOU MUST GO-BACKWARD IN YOUR WEB-BROWSER.  
-ANY TYPE OF USAGE IN ANY FORM OR WAY, GIVES YOUR FULL AGREEMENT WITH ALL TERMS-and-CONDITIONS OF THIS HR-ROSL LICENSE/CONTRACT.  
-HR-ROSL = HUMAN-RIGHTS RESPECTFUL OPEN SOURCE LICENSE/CONTRACT.  
+<b>HR-ROSL</b> = HUMAN-RIGHTS RESPECTFUL OPEN SOURCE LICENSE/CONTRACT.  
+HumanRightsROSL = HR-ROSL.  
+CLICK ON THIS LINK TO VIEW HR-ROSL LICENSE/CONTRACT'S ALL CONDITIONS+TERMS <a href="HumanRightsROSL.txt">HumanRightsROSL</a>.  
+
+ALL INFORMATION, ITEMS, WIKI BASED PAGES, SUB-PAGES, CONTENTS, ETC OF THIS HR-ROSL PROJECT ARE LICENSED UNDER THE <a href="HumanRightsROSL.txt">HumanRightsROSL</a> LICENSE/CONTRACT.  
+IF YOU DO NOT AGREE WITH ALL THE CONDITIONS AND TERMS OF THE HR-ROSL LICENSE/CONTRACT, THEN YOU CANNOT USE ANY INFO OR ANY TYPE OF ITEM IN ANY FORM OR WAY,  
+SO YOU CANNOT SCROLL-DOWN OR VIEW, ETC, YOU MUST GO-BACKWARD IN YOUR WEB-BROWSER, OUT OF ANY WEBSITES RELEASED WITH/UNDER HR-ROSL LICENSE/CONTRACT.  
+<br />
+ANY TYPE OF USAGE IN ANY FORM OR WAY, GIVES YOUR FULL CONSENT AND AGREEMENT WITH ALL CONDITIONS AND TERMS OF THIS HR-ROSL LICENSE/CONTRACT.  
 <br />
 <br />
 <br />
@@ -11,6 +16,16 @@ HR-ROSL = HUMAN-RIGHTS RESPECTFUL OPEN SOURCE LICENSE/CONTRACT.
 <br />
 <br />
 <br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
 <h1>HumanRightsROSL</h1>
 <b>H</b>uman-<b>R</b>ights <b>R</b>espectful <b>O</b>pen-<b>S</b>ource <b>L</b>icense = <a href="HumanRightsROSL.txt">HumanRightsROSL</a> (HR-ROSL).  
 <br />
@@ -33,7 +48,7 @@ Use this license to create a better & peaceful world/earth for everyone.
 Help yourself & others with this license, to increase Human-Rights in software, cyberspace, and also in any physical locations, everywhere.  
 Contributors & Developers & Volunteers & Legal-Advisors, please fork this project, improve it or correct mistakes, then send us a "pull request" to consider your change(s)/modification(s) integrated into this license/project . Thanks in advance for your patience, contribution(s), input & help.  
 (All/any eligible contributions, discussions, improvements are subject-to and under HumanRightsROSL license).  
-(Let us know if you want to join as a member of this project, here).  
+(Let us know if you want to join as a member of this project, <a href="HR-ROSL - Members">here</a>).  
 <br />
 
 Civilized societies (attempt-to) make sure there are restrictions,limitations,etc on everything and everyone , so that excessive power/ability/data/money, etc are not concentrated/centralized in the hand (or under direct-control) of one human/person/race/entity/thing , or else, it is easier to abuse or use them for harm/steal/violate/kill, etc, etc.  
